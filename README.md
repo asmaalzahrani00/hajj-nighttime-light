@@ -66,7 +66,7 @@ its spatiotemporal patterns.
 ## Citation
 
 If you use this code, please cite the article above and this repository:
-[Zenodo DOI].
+https://doi.org/10.5281/zenodo.25631602
 
 ## License
 
